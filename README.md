@@ -18,8 +18,8 @@ KIE Sandbox is an open-source business automation workbench that enables you to 
 1. Clone this repository:
 
    ```
-   git clone https://github.com/aletyx-labs/kie-10.0.0-sandbox.git
-   cd kie-10.0.0-sandbox
+   git clone https://github.com/aletyx-labs/kie-10.1.0-sandbox.git
+   cd kie-10.1.0-sandbox
    ```
 
 2. Start the containers, which will build the workspace Dockerfile to use for the kie_sandbox container. If you add a `-d` it will run it in detached mode so that the terminal is still accessible and not tied to the running of the compose file, but is purely optional:

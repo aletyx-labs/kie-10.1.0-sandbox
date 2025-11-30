@@ -2,14 +2,13 @@ version: "3.8"
 services:
   playground:
     container_name: playground
-    image: timwuthenow/aletyx-playground:latest
-    # image: apache/incubator-kie-sandbox-webapp:main
+    image: apache/incubator-kie-sandbox-webapp:10.1.0
     platform: linux/amd64
     ports:
       - 9090:8080
     environment:
-      #KIE_SANDBOX_DEV_DEPLOYMENT_DMN_FORM_WEBAPP_IMAGE_URL: apache/incubator-kie-sandbox-dev-deployment-dmn-form-webapp:10.0.0
-      #KIE_SANDBOX_DEV_DEPLOYMENT_KOGITO_QUARKUS_BLANK_APP_IMAGE_URL: apache/incubator-kie-sandbox-dev-deployment-quarkus-blank-app:10.0.0
+      #KIE_SANDBOX_DEV_DEPLOYMENT_DMN_FORM_WEBAPP_IMAGE_URL: apache/incubator-kie-sandbox-dev-deployment-dmn-form-webapp:10.1.0
+      #KIE_SANDBOX_DEV_DEPLOYMENT_KOGITO_QUARKUS_BLANK_APP_IMAGE_URL: apache/incubator-kie-sandbox-dev-deployment-quarkus-blank-app:10.1.0
       KIE_SANDBOX_REQUIRE_CUSTOM_COMMIT_MESSAGE: true
       KIE_SANDBOX_EXTENDED_SERVICES_URL: ${EXTENDED_SERVICES_URL:-http://localhost:21345}
       KIE_SANDBOX_CORS_PROXY_URL: ${CORS_PROXY_URL:-http://localhost:7081}
@@ -128,12 +127,12 @@ services:
   extended_services:
     container_name: extended_services
     platform: linux/amd64
-    image: apache/incubator-kie-sandbox-extended-services:10.0.0
+    image: apache/incubator-kie-sandbox-extended-services:10.1.0
     ports:
       - 21345:21345
 
   cors:
-    image: apache/incubator-kie-cors-proxy:10.0.0
+    image: apache/incubator-kie-cors-proxy:10.1.0
     platform: linux/amd64
     container_name: cors
     ports:
